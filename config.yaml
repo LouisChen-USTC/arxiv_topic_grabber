@@ -1,5 +1,5 @@
-ads_api_token: "wwGa3AoxGy0kQPXeKeH34qxNDNDpXRbXDnknXmal"
-zhipu_api_key: "5a8de5cc83ce43bdb5954fdd6d4fe375.yiCnvveBnCZRO2AA"
+ads_api_token: "my_ads_api"
+zhipu_api_key: "my_zhipu_api"
 zhipu_base_url: "https://open.bigmodel.cn/api/paas/v4/"
 zhipu_model: "glm-5.1"
 default_output_dir: "output"
