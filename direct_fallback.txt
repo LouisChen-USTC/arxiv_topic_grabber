@@ -1,0 +1,22 @@
+SciX Topic Grabber Report
+Total papers: 1
+============================================================
+
+============================================================
+Paper #1
+============================================================
+Title: The Stellar Origin of "V-shaped" Spectral Energy Distributions in Lyα-emitting Little Red Dots Revealed by JWST/MIRI
+Authors: Ren, Jian, Liu, F. S., Li, Nan, Song, Qi, Zhao, Pinsong, Cui, Qifan, Li, Yubin, Mo, Hao, Wang, Guanghuan, Yesuf, Hassen M., Wang, Weichen
+Year: 2026  |  Published in: The Astrophysical Journal  |  Citations: 0  |  Reads: 1
+Link: https://ui.adsabs.harvard.edu/abs/2026ApJ..1003..150R/abstract
+DOI: https://doi.org/10.3847/1538-4357/ae5e4d
+Bibcode: 2026ApJ..1003..150R
+------------------------------------------------------------
+Summary:
+• Identified six high-redshift "little red dots" (LRDs) from a parent sample of MUSE-selected Lyα emitters in the GOODS-S field using deep JWST multiband imaging.
+• Found that the LRDs possess asymmetric Lyα line profiles with suppressed blue wings and narrow widths (FWHM < 300 km s−1).
+• Demonstrated via spectral energy distribution (SED) modeling that while an AGN component may appear to contribute significantly to optical luminosity without mid-infrared data, including MIRI data shows the long-wavelength emission is well-reproduced by stellar populations with strong nebular emission.
+• Revealed through morphological analysis that the LRDs are compact in the rest-frame optical but exhibit more extended structures in the rest-frame UV.
+• Concluded that AGN activity is not required to explain most narrow-line LRDs in the sample, which are consistent with being compact, star-forming galaxies, emphasizing that rest-frame near-infrared observations are essential and infrared excess alone is unreliable for identifying AGN.
+============================================================
+

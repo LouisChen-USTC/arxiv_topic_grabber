@@ -1,0 +1,2 @@
+[console_scripts]
+scix-grabber = scix_grabber.cli:main

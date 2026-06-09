@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+scix_grabber/__init__.py
+scix_grabber/api_client.py
+scix_grabber/cli.py
+scix_grabber/config.py
+scix_grabber/grab.py
+scix_grabber/summarizer.py
+scix_grabber/writer.py
+scix_grabber.egg-info/PKG-INFO
+scix_grabber.egg-info/SOURCES.txt
+scix_grabber.egg-info/dependency_links.txt
+scix_grabber.egg-info/entry_points.txt
+scix_grabber.egg-info/requires.txt
+scix_grabber.egg-info/top_level.txt

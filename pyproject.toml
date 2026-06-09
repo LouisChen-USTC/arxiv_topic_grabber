@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scix-grabber"
+version = "0.1.0"
+description = "Search SciX/ADS for papers by keyword and generate summarized reports"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Changhao Chen" },
+]
+dependencies = [
+    "httpx>=0.25.0",
+    "openai>=1.30.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+scix-grabber = "scix_grabber.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["scix_grabber*"]
+
+[project.urls]
+Repository = "https://github.com/yourname/arxiv_topic_grabber"
